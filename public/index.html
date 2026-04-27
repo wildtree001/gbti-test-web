@@ -1126,6 +1126,335 @@
         gap: 6px 14px;
       }
     }
+
+    .trade-form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #4b5a51;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+      background: #fff;
+      transition: border-color .16s ease, box-shadow .16s ease;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #8aa794;
+      box-shadow: 0 0 0 3px rgba(138, 167, 148, 0.15);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .form-hint {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .trade-list {
+      margin-top: 16px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .trade-item {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      background: linear-gradient(180deg, #fff, #fbfdfb);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .trade-type-badge {
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      min-width: 40px;
+      text-align: center;
+    }
+
+    .trade-type-badge.buy {
+      background: #e8f5ec;
+      color: #2e5a3c;
+    }
+
+    .trade-type-badge.sell {
+      background: #f5e8e8;
+      color: #5a2e2e;
+    }
+
+    .trade-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .trade-stock {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .trade-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .trade-meta span:not(:last-child)::after {
+      content: ' · ';
+      color: #b5c2ba;
+    }
+
+    .trade-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .trade-action-btn {
+      padding: 6px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all .16s ease;
+    }
+
+    .trade-action-btn:hover {
+      background: var(--soft);
+      border-color: #c5d3c9;
+    }
+
+    .trade-action-btn.delete {
+      color: #9a4444;
+    }
+
+    .trade-action-btn.delete:hover {
+      background: #fef0f0;
+      border-color: #e8b8b8;
+    }
+
+    .trade-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .trade-stat-card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      background: #fff;
+      text-align: center;
+    }
+
+    .trade-stat-value {
+      font-size: 22px;
+      font-weight: 800;
+      color: #3f5a49;
+      line-height: 1.2;
+    }
+
+    .trade-stat-label {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .trade-section-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #2a372f;
+      margin-bottom: 8px;
+      margin-top: 20px;
+    }
+
+    .trade-section-title:first-child {
+      margin-top: 0;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 32px 16px;
+      color: var(--muted);
+      border: 1px dashed var(--line);
+      border-radius: 12px;
+      background: var(--soft);
+    }
+
+    .empty-state p {
+      margin: 0;
+      line-height: 1.8;
+    }
+
+    .analysis-highlight {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .highlight-card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      background: linear-gradient(135deg, #fff, #f7fbf8);
+    }
+
+    .highlight-card.warning {
+      background: linear-gradient(135deg, #fff, #fdf4f4);
+      border-color: #e8c8c8;
+    }
+
+    .highlight-card.positive {
+      background: linear-gradient(135deg, #fff, #f4fdf5);
+      border-color: #c8e8cc;
+    }
+
+    .highlight-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #5a6b60;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+
+    .highlight-content {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #2a372f;
+      line-height: 1.6;
+    }
+
+    .highlight-tag {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .highlight-tag.warning {
+      background: #fff0f0;
+      color: #8b3c3c;
+    }
+
+    .highlight-tag.positive {
+      background: #f0fff2;
+      color: #3c8b4a;
+    }
+
+    .behavior-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .behavior-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px;
+      border-radius: 10px;
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+
+    .behavior-icon {
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .behavior-text {
+      flex: 1;
+      font-size: 13px;
+      color: #3b4a40;
+      line-height: 1.7;
+    }
+
+    .risk-alert {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 12px;
+      border-left: 4px solid;
+    }
+
+    .risk-alert.high {
+      background: #fff5f5;
+      border-left-color: #d9534f;
+    }
+
+    .risk-alert.medium {
+      background: #fffbf0;
+      border-left-color: #f0ad4e;
+    }
+
+    .risk-alert.low {
+      background: #f5fff7;
+      border-left-color: #5cb85c;
+    }
+
+    .risk-title {
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+
+    .risk-alert.high .risk-title { color: #a94442; }
+    .risk-alert.medium .risk-title { color: #8a6d3b; }
+    .risk-alert.low .risk-title { color: #3c763d; }
+
+    .risk-content {
+      font-size: 13px;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    @media (max-width: 860px) {
+      .trade-form-grid {
+        grid-template-columns: 1fr;
+      }
+      .trade-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .analysis-highlight {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1142,6 +1471,7 @@
           <p class="sub">3 分钟快速评估你的交易风格与风险倾向，得到更清晰的投资行为画像。</p>
           <div class="hero-actions">
             <button id="startBtn" class="btn-primary">立即开始测试</button>
+            <button id="tradeAnalyzeBtn" class="btn-secondary">交易记录分析</button>
           </div>
           <div class="hero-trust">
             <span>完全免费</span>
@@ -1348,6 +1678,193 @@
         <div class="result-actions">
           <button id="restartBtn" class="btn-secondary">重新测试</button>
           <button id="toTopBtn" class="btn-primary">回到首页</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="trade" class="screen">
+      <div class="test-wrap card">
+        <div class="topbar">
+          <div class="eyebrow">GBTI · 交易记录分析</div>
+        </div>
+
+        <div class="hero hero-home" style="border: 0; padding: 0; margin: 0; background: transparent;">
+          <div style="margin-bottom: 16px;">
+            <h2 style="font-size: 24px; color: #1f2a22; margin: 0 0 8px 0;">基于真实交易记录，生成你的股民画像</h2>
+            <p class="sub" style="margin: 0; color: #5f6c63;">录入你的交易记录，系统将自动分析你的交易风格并生成 GBTI 人格类型。</p>
+          </div>
+        </div>
+
+        <div class="trade-section-title">添加交易记录</div>
+        <form id="tradeForm">
+          <div class="trade-form-grid">
+            <div class="form-group">
+              <label for="tradeDate">交易日期</label>
+              <input type="date" id="tradeDate" required>
+            </div>
+            <div class="form-group">
+              <label for="tradeType">交易类型</label>
+              <select id="tradeType" required>
+                <option value="buy">买入</option>
+                <option value="sell">卖出</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="stockName">股票名称/代码</label>
+              <input type="text" id="stockName" placeholder="例如：贵州茅台 / 600519" required>
+            </div>
+            <div class="form-group">
+              <label for="tradePrice">交易价格</label>
+              <input type="number" id="tradePrice" placeholder="输入成交价格" step="0.01" min="0" required>
+            </div>
+            <div class="form-group">
+              <label for="tradeQuantity">交易数量（股）</label>
+              <input type="number" id="tradeQuantity" placeholder="输入交易股数" min="1" required>
+            </div>
+            <div class="form-group">
+              <label for="positionRatio">单票持仓占比（%）</label>
+              <input type="number" id="positionRatio" placeholder="0-100" min="0" max="100" required>
+              <span class="form-hint">该股票占总资金的比例</span>
+            </div>
+            <div class="form-group">
+              <label for="totalPosition">总仓位（%）</label>
+              <input type="number" id="totalPosition" placeholder="0-100" min="0" max="100" required>
+              <span class="form-hint">当前所有持仓占总资金比例</span>
+            </div>
+            <div class="form-group full-width">
+              <label for="tradeNote">交易备注（可选）</label>
+              <textarea id="tradeNote" placeholder="记录当时的交易思路、情绪状态等..."></textarea>
+            </div>
+          </div>
+          <div class="actions-bottom" style="margin-top: 16px;">
+            <div class="actions-btns">
+              <button type="button" id="tradeBackBtn" class="btn-secondary">返回首页</button>
+              <button type="submit" class="btn-primary">添加记录</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="trade-section-title">交易记录列表</div>
+        <div id="tradeStats" class="trade-stats"></div>
+        <div id="tradeList" class="trade-list"></div>
+
+        <div class="actions-bottom" style="margin-top: 24px;">
+          <div class="actions-btns">
+            <button id="clearTradesBtn" class="btn-secondary">清空所有记录</button>
+            <button id="analyzeTradesBtn" class="btn-primary" disabled>开始分析</button>
+          </div>
+          <div class="hint" style="margin-top: 8px;">至少需要 3 条交易记录才能进行分析</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tradeResult" class="screen">
+      <div class="result-wrap card">
+        <div class="result-top">
+          <article class="result-share-card">
+            <div class="share-card-head">
+              <span class="share-brand">GBTI · 交易记录分析报告</span>
+            </div>
+
+            <div class="share-card-main">
+              <div id="tradePosterBox" class="poster-box no-image">
+                <img id="tradePosterImage" class="poster-image" alt="类型图片" />
+                <div class="poster-type">
+                  <div id="tradeResultTypeCn" class="poster-type-cn">大A守望者</div>
+                  <div id="tradeResultTypeEn" class="poster-type-en">DEFENDER A</div>
+                </div>
+                <div id="tradePosterCaption">基于你的交易记录生成的人格画像</div>
+              </div>
+
+              <div class="type-box">
+                <div class="share-remark-label">一句话锐评</div>
+                <div id="tradeResultRemark" class="result-remark">你更相信规则，而不是故事；更相信节奏，而不是情绪。</div>
+
+                <div class="share-highlight">
+                  <div id="tradeResultModeKicker" class="type-kicker">交易记录分析结果</div>
+                  <div id="tradeMatchBadge" class="match">匹配度 77%</div>
+                </div>
+
+                <div class="share-tag-wrap">
+                  <div class="share-tag-title">人格标签</div>
+                  <div id="tradeTagList" class="chip-list share-chip-list"></div>
+                </div>
+
+                <div class="share-meta">
+                  <div id="tradeResultTypeSub" class="type-subname">基于你的真实交易行为生成的画像。</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="trade-section-title">交易统计概览</div>
+        <div id="tradeAnalysisStats" class="trade-stats"></div>
+
+        <div class="analysis-highlight">
+          <div class="highlight-card positive">
+            <div class="highlight-title">交易风格</div>
+            <div id="tradeStyleContent" class="highlight-content"></div>
+            <span id="tradeStyleTag" class="highlight-tag positive">风格评估</span>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-title">风险偏好</div>
+            <div id="tradeRiskContent" class="highlight-content"></div>
+            <span id="tradeRiskTag" class="highlight-tag">风险等级</span>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-title">行为特征</div>
+            <div id="tradeBehaviorContent" class="highlight-content"></div>
+            <span id="tradeBehaviorTag" class="highlight-tag">特征描述</span>
+          </div>
+        </div>
+
+        <div class="analysis-box">
+          <h3>该类型的简单解读</h3>
+          <p id="tradeResultDesc"></p>
+        </div>
+
+        <div class="reason-box">
+          <h3>分析命中理由</h3>
+          <div class="reason-grid">
+            <div class="reason-card">
+              <div class="reason-label">主导因子</div>
+              <div id="tradeReasonMain" class="reason-value">指数信徒</div>
+            </div>
+            <div class="reason-card">
+              <div class="reason-label">第二标签</div>
+              <div id="tradeReasonSecond" class="reason-value">结构优先</div>
+            </div>
+            <div class="reason-card">
+              <div class="reason-label">第三标签</div>
+              <div id="tradeReasonThird" class="reason-value">防守第一</div>
+            </div>
+            <div class="reason-card">
+              <div class="reason-label">人格判断</div>
+              <div id="tradeReasonJudge" class="reason-judge">基于交易记录的综合判断。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trade-section-title">行为特征分析</div>
+        <div id="tradeBehaviorList" class="behavior-list"></div>
+
+        <div class="trade-section-title">风险提示</div>
+        <div id="tradeRiskAlerts"></div>
+
+        <div class="dim-box">
+          <h3>十五维度评分（基于交易记录）</h3>
+          <div id="tradeDimList" class="dim-list"></div>
+        </div>
+
+        <div class="note-box">
+          <h3>风险声明</h3>
+          <p>本分析仅供娱乐，不构成投资建议。分析结果基于你提供的交易记录，仅供参考。</p>
+        </div>
+
+        <div class="result-actions">
+          <button id="tradeRecordBtn" class="btn-secondary">继续添加记录</button>
+          <button id="tradeToTopBtn" class="btn-primary">回到首页</button>
         </div>
       </div>
     </section>
@@ -2481,6 +2998,731 @@
     document.getElementById('submitBtn').addEventListener('click', renderResult);
     document.getElementById('restartBtn').addEventListener('click', startTest);
     document.getElementById('toTopBtn').addEventListener('click', () => showScreen('intro'));
+
+    const TRADE_STORAGE_KEY = 'gbti_trade_records';
+    const tradeApp = {
+      records: [],
+      editingId: null
+    };
+
+    function loadTradeRecords() {
+      try {
+        const stored = localStorage.getItem(TRADE_STORAGE_KEY);
+        if (stored) {
+          tradeApp.records = JSON.parse(stored);
+        }
+      } catch (e) {
+        tradeApp.records = [];
+      }
+      return tradeApp.records;
+    }
+
+    function saveTradeRecords() {
+      try {
+        localStorage.setItem(TRADE_STORAGE_KEY, JSON.stringify(tradeApp.records));
+      } catch (e) {
+        console.error('Failed to save trade records:', e);
+      }
+    }
+
+    function generateTradeId() {
+      return 'trade_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    }
+
+    function formatPrice(price) {
+      return Number(price).toFixed(2);
+    }
+
+    function formatDate(dateStr) {
+      const date = new Date(dateStr);
+      return date.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' });
+    }
+
+    function renderTradeStats() {
+      const statsContainer = document.getElementById('tradeStats');
+      const records = tradeApp.records;
+
+      if (records.length === 0) {
+        statsContainer.innerHTML = '';
+        return;
+      }
+
+      const buyCount = records.filter(r => r.type === 'buy').length;
+      const sellCount = records.filter(r => r.type === 'sell').length;
+      const avgPosition = records.reduce((sum, r) => sum + Number(r.totalPosition || 0), 0) / records.length;
+      const uniqueStocks = new Set(records.map(r => r.stockName.trim())).size;
+
+      statsContainer.innerHTML = `
+        <div class="trade-stat-card">
+          <div class="trade-stat-value">${records.length}</div>
+          <div class="trade-stat-label">总记录数</div>
+        </div>
+        <div class="trade-stat-card">
+          <div class="trade-stat-value">${buyCount}/${sellCount}</div>
+          <div class="trade-stat-label">买入/卖出</div>
+        </div>
+        <div class="trade-stat-card">
+          <div class="trade-stat-value">${avgPosition.toFixed(0)}%</div>
+          <div class="trade-stat-label">平均仓位</div>
+        </div>
+        <div class="trade-stat-card">
+          <div class="trade-stat-value">${uniqueStocks}</div>
+          <div class="trade-stat-label">涉及股票</div>
+        </div>
+      `;
+    }
+
+    function renderTradeList() {
+      const listContainer = document.getElementById('tradeList');
+      const records = [...tradeApp.records].sort((a, b) => new Date(b.date) - new Date(a.date));
+
+      if (records.length === 0) {
+        listContainer.innerHTML = `
+          <div class="empty-state">
+            <p>暂无交易记录</p>
+            <p style="margin-top: 8px; font-size: 13px;">添加至少 3 条交易记录即可开始分析</p>
+          </div>
+        `;
+      } else {
+        listContainer.innerHTML = records.map(record => `
+          <div class="trade-item" data-id="${record.id}">
+            <span class="trade-type-badge ${record.type}">
+              ${record.type === 'buy' ? '买入' : '卖出'}
+            </span>
+            <div class="trade-main">
+              <div class="trade-stock">${record.stockName}</div>
+              <div class="trade-meta">
+                <span>${formatDate(record.date)}</span>
+                <span>${formatPrice(record.price)}元 × ${record.quantity}股</span>
+                <span>仓位 ${record.totalPosition}%</span>
+                ${record.note ? `<span>备注: ${record.note.substring(0, 20)}${record.note.length > 20 ? '...' : ''}</span>` : ''}
+              </div>
+            </div>
+            <div class="trade-actions">
+              <button class="trade-action-btn delete" data-id="${record.id}">删除</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      document.querySelectorAll('.trade-action-btn.delete').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const id = e.target.dataset.id;
+          if (confirm('确定要删除这条交易记录吗？')) {
+            deleteTradeRecord(id);
+          }
+        });
+      });
+
+      renderTradeStats();
+      updateAnalyzeButton();
+    }
+
+    function deleteTradeRecord(id) {
+      tradeApp.records = tradeApp.records.filter(r => r.id !== id);
+      saveTradeRecords();
+      renderTradeList();
+    }
+
+    function clearAllTradeRecords() {
+      if (confirm('确定要清空所有交易记录吗？此操作不可恢复。')) {
+        tradeApp.records = [];
+        saveTradeRecords();
+        renderTradeList();
+      }
+    }
+
+    function updateAnalyzeButton() {
+      const analyzeBtn = document.getElementById('analyzeTradesBtn');
+      const hasEnoughRecords = tradeApp.records.length >= 3;
+      analyzeBtn.disabled = !hasEnoughRecords;
+    }
+
+    function showTradeScreen() {
+      loadTradeRecords();
+      renderTradeList();
+      document.getElementById('tradeDate').valueAsDate = new Date();
+      showScreen('trade');
+    }
+
+    function initTradeForm() {
+      const form = document.getElementById('tradeForm');
+      const dateInput = document.getElementById('tradeDate');
+
+      dateInput.valueAsDate = new Date();
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const record = {
+          id: generateTradeId(),
+          date: document.getElementById('tradeDate').value,
+          type: document.getElementById('tradeType').value,
+          stockName: document.getElementById('stockName').value.trim(),
+          price: parseFloat(document.getElementById('tradePrice').value),
+          quantity: parseInt(document.getElementById('tradeQuantity').value),
+          positionRatio: parseFloat(document.getElementById('positionRatio').value),
+          totalPosition: parseFloat(document.getElementById('totalPosition').value),
+          note: document.getElementById('tradeNote').value.trim(),
+          createdAt: Date.now()
+        };
+
+        if (!record.date || !record.type || !record.stockName || 
+            isNaN(record.price) || isNaN(record.quantity) ||
+            isNaN(record.positionRatio) || isNaN(record.totalPosition)) {
+          alert('请填写所有必填字段');
+          return;
+        }
+
+        tradeApp.records.push(record);
+        saveTradeRecords();
+        renderTradeList();
+
+        form.reset();
+        dateInput.valueAsDate = new Date();
+
+        if (tradeApp.records.length === 3) {
+          alert('已添加 3 条记录，现在可以开始分析了！');
+        }
+      });
+    }
+
+    function analyzeTradeRecords() {
+      const records = tradeApp.records;
+      if (records.length < 3) {
+        alert('至少需要 3 条交易记录才能进行分析');
+        return;
+      }
+
+      const analysis = computeTradeAnalysis(records);
+      renderTradeAnalysisResult(analysis);
+    }
+
+    function computeTradeAnalysis(records) {
+      const stats = {
+        total: records.length,
+        buys: records.filter(r => r.type === 'buy').length,
+        sells: records.filter(r => r.type === 'sell').length,
+        avgPosition: records.reduce((sum, r) => sum + Number(r.totalPosition || 0), 0) / records.length,
+        avgSinglePosition: records.reduce((sum, r) => sum + Number(r.positionRatio || 0), 0) / records.length,
+        highPositionCount: records.filter(r => Number(r.totalPosition) >= 80).length,
+        lowPositionCount: records.filter(r => Number(r.totalPosition) <= 30).length,
+        uniqueStocks: new Set(records.map(r => r.stockName.trim())).size,
+        dateRange: getDateRange(records),
+        buyRatio: records.filter(r => r.type === 'buy').length / records.length
+      };
+
+      const dimensions = computeTradeDimensions(records, stats);
+
+      const rawScores = {};
+      const levels = {};
+
+      dimensionOrder.forEach(dim => {
+        rawScores[dim] = dimensions[dim] || 2;
+        levels[dim] = sumToLevel(rawScores[dim]);
+      });
+
+      const userVector = dimensionOrder.map(dim => levelNum(levels[dim]));
+      const ranked = NORMAL_TYPES.map(type => {
+        const vector = parsePattern(type.pattern).map(levelNum);
+        let distance = 0;
+        let exact = 0;
+        for (let i = 0; i < vector.length; i++) {
+          const diff = Math.abs(userVector[i] - vector[i]);
+          distance += diff;
+          if (diff === 0) exact += 1;
+        }
+        const similarity = Math.max(0, Math.round((1 - distance / 30) * 100));
+        return { ...type, ...TYPE_LIBRARY[type.code], distance, exact, similarity };
+      }).sort((a, b) => {
+        if (a.distance !== b.distance) return a.distance - b.distance;
+        if (b.exact !== a.exact) return b.exact - a.exact;
+        return b.similarity - a.similarity;
+      });
+
+      const bestNormal = ranked[0];
+
+      let finalType = bestNormal;
+      let modeKicker = '交易记录分析结果';
+      let badge = `匹配度 ${bestNormal.similarity}% · 基于 ${records.length} 条记录`;
+      let sub = '基于你的真实交易行为生成的股民人格画像。';
+
+      if (stats.avgPosition >= 80 && stats.buyRatio >= 0.7) {
+        finalType = TYPE_LIBRARY.TEN_JQKA;
+        modeKicker = '隐藏人格已激活';
+        badge = '匹配度 100% · 梭哈型交易风格';
+        sub = '你的交易记录显示出极强的进攻倾向，典型的「梭哈 King」风格。';
+      }
+
+      return {
+        stats,
+        dimensions,
+        rawScores,
+        levels,
+        ranked,
+        bestNormal,
+        finalType,
+        modeKicker,
+        badge,
+        sub
+      };
+    }
+
+    function getDateRange(records) {
+      if (records.length === 0) return 0;
+      const dates = records.map(r => new Date(r.date).getTime());
+      const min = Math.min(...dates);
+      const max = Math.max(...dates);
+      return Math.ceil((max - min) / (1000 * 60 * 60 * 24)) + 1;
+    }
+
+    function computeTradeDimensions(records, stats) {
+      const dims = {};
+
+      if (stats.avgPosition >= 80) {
+        dims.R1 = 5;
+      } else if (stats.avgPosition >= 50) {
+        dims.R1 = 4;
+      } else {
+        dims.R1 = 2;
+      }
+
+      const highPosRatio = stats.highPositionCount / stats.total;
+      if (highPosRatio >= 0.5) {
+        dims.R2 = 5;
+      } else if (highPosRatio >= 0.3) {
+        dims.R2 = 4;
+      } else {
+        dims.R2 = 2;
+      }
+
+      if (stats.avgSinglePosition >= 50) {
+        dims.R3 = 5;
+      } else if (stats.avgSinglePosition >= 30) {
+        dims.R3 = 4;
+      } else {
+        dims.R3 = 2;
+      }
+
+      if (stats.dateRange <= 7) {
+        dims.T1 = 5;
+      } else if (stats.dateRange <= 30) {
+        dims.T1 = 4;
+      } else {
+        dims.T1 = 2;
+      }
+
+      const sellRatio = stats.sells / stats.total;
+      if (sellRatio >= 0.5) {
+        dims.T2 = 2;
+      } else if (sellRatio >= 0.3) {
+        dims.T2 = 3;
+      } else {
+        dims.T2 = 5;
+      }
+
+      const consistentPositions = records.filter(r => {
+        const pos = Number(r.totalPosition);
+        return pos >= 40 && pos <= 70;
+      }).length / stats.total;
+      if (consistentPositions >= 0.6) {
+        dims.T3 = 5;
+      } else if (consistentPositions >= 0.4) {
+        dims.T3 = 4;
+      } else {
+        dims.T3 = 2;
+      }
+
+      if (stats.uniqueStocks > 5) {
+        dims.I1 = 4;
+      } else if (stats.uniqueStocks > 2) {
+        dims.I1 = 3;
+      } else {
+        dims.I1 = 2;
+      }
+
+      if (stats.uniqueStocks <= 3) {
+        dims.I2 = 5;
+      } else if (stats.uniqueStocks <= 5) {
+        dims.I2 = 3;
+      } else {
+        dims.I2 = 2;
+      }
+
+      if (stats.uniqueStocks > 5 && stats.dateRange <= 14) {
+        dims.I3 = 5;
+      } else if (stats.uniqueStocks > 3) {
+        dims.I3 = 4;
+      } else {
+        dims.I3 = 2;
+      }
+
+      if (stats.highPositionCount === stats.total) {
+        dims.M1 = 2;
+      } else if (stats.lowPositionCount === stats.total) {
+        dims.M1 = 5;
+      } else {
+        dims.M1 = 4;
+      }
+
+      if (stats.buyRatio >= 0.7 && stats.avgPosition >= 70) {
+        dims.M2 = 5;
+      } else if (stats.buyRatio >= 0.5) {
+        dims.M2 = 4;
+      } else {
+        dims.M2 = 2;
+      }
+
+      if (stats.sells >= stats.buys * 0.8) {
+        dims.M3 = 5;
+      } else if (stats.sells >= stats.buys * 0.5) {
+        dims.M3 = 4;
+      } else {
+        dims.M3 = 2;
+      }
+
+      if (stats.avgSinglePosition <= 30) {
+        dims.S1 = 5;
+      } else if (stats.avgSinglePosition <= 50) {
+        dims.S1 = 4;
+      } else {
+        dims.S1 = 2;
+      }
+
+      if (stats.total >= 10) {
+        dims.S2 = 5;
+      } else if (stats.total >= 5) {
+        dims.S2 = 4;
+      } else {
+        dims.S2 = 2;
+      }
+
+      if (consistentPositions >= 0.7) {
+        dims.S3 = 5;
+      } else if (consistentPositions >= 0.5) {
+        dims.S3 = 4;
+      } else {
+        dims.S3 = 2;
+      }
+
+      return dims;
+    }
+
+    function renderTradeAnalysisResult(analysis) {
+      const type = analysis.finalType;
+      const profile = getTypeProfile(type);
+
+      document.getElementById('tradeResultModeKicker').textContent = analysis.modeKicker;
+      document.getElementById('tradeResultTypeCn').textContent = type.cn;
+      document.getElementById('tradeResultTypeEn').textContent = type.code.replace(/_/g, ' ');
+      document.getElementById('tradeMatchBadge').textContent = analysis.badge;
+      document.getElementById('tradeResultTypeSub').textContent = analysis.sub;
+      document.getElementById('tradeResultDesc').textContent = type.desc;
+      document.getElementById('tradePosterCaption').textContent = type.intro;
+      document.getElementById('tradeResultRemark').textContent = profile.remark;
+      document.getElementById('tradeReasonMain').textContent = profile.reasons.main;
+      document.getElementById('tradeReasonSecond').textContent = profile.reasons.second;
+      document.getElementById('tradeReasonThird').textContent = profile.reasons.third;
+      document.getElementById('tradeReasonJudge').textContent = profile.reasons.judge;
+
+      document.getElementById('tradeTagList').innerHTML = profile.tags.map(tag => 
+        `<span class="chip">${tag}</span>`
+      ).join('');
+
+      const stats = analysis.stats;
+      document.getElementById('tradeAnalysisStats').innerHTML = `
+        <div class="trade-stat-card">
+          <div class="trade-stat-value">${stats.total}</div>
+          <div class="trade-stat-label">分析记录数</div>
+        </div>
+        <div class="trade-stat-card">
+          <div class="trade-stat-value">${stats.buys}/${stats.sells}</div>
+          <div class="trade-stat-label">买入/卖出</div>
+        </div>
+        <div class="trade-stat-card">
+          <div class="trade-stat-value">${stats.avgPosition.toFixed(0)}%</div>
+          <div class="trade-stat-label">平均仓位</div>
+        </div>
+        <div class="trade-stat-card">
+          <div class="trade-stat-value">${stats.dateRange}天</div>
+          <div class="trade-stat-label">交易跨度</div>
+        </div>
+      `;
+
+      const styleAnalysis = getStyleAnalysis(analysis);
+      document.getElementById('tradeStyleContent').textContent = styleAnalysis.content;
+      document.getElementById('tradeStyleTag').textContent = styleAnalysis.tag;
+
+      const riskAnalysis = getRiskAnalysis(analysis);
+      document.getElementById('tradeRiskContent').textContent = riskAnalysis.content;
+      document.getElementById('tradeRiskTag').textContent = riskAnalysis.tag;
+      document.getElementById('tradeRiskTag').className = `highlight-tag ${riskAnalysis.class}`;
+
+      const behaviorAnalysis = getBehaviorAnalysis(analysis);
+      document.getElementById('tradeBehaviorContent').textContent = behaviorAnalysis.content;
+      document.getElementById('tradeBehaviorTag').textContent = behaviorAnalysis.tag;
+
+      renderTradeBehaviorList(analysis);
+      renderTradeRiskAlerts(analysis);
+
+      document.getElementById('tradeDimList').innerHTML = dimensionOrder.map(dim => {
+        const level = analysis.levels[dim];
+        const explanation = DIM_EXPLANATIONS[dim][level];
+        return `
+          <div class="dim-item">
+            <div class="dim-item-top">
+              <div class="dim-item-name">${dimensionMeta[dim].name}</div>
+              <div class="dim-item-score">${level} / ${analysis.rawScores[dim]} 分</div>
+            </div>
+            <p>${explanation}</p>
+          </div>
+        `;
+      }).join('');
+
+      const posterBox = document.getElementById('tradePosterBox');
+      const posterImage = document.getElementById('tradePosterImage');
+      const imageSrc = TYPE_IMAGES[type.code];
+
+      posterImage.onerror = () => {
+        posterImage.removeAttribute('src');
+        posterBox.classList.add('no-image');
+      };
+
+      if (imageSrc) {
+        posterImage.src = imageSrc;
+        posterImage.alt = `${type.code}（${type.cn}）`;
+        posterBox.classList.remove('no-image');
+      } else {
+        posterImage.removeAttribute('src');
+        posterImage.alt = '';
+        posterBox.classList.add('no-image');
+      }
+
+      showScreen('tradeResult');
+    }
+
+    function getStyleAnalysis(analysis) {
+      const stats = analysis.stats;
+      if (stats.avgPosition >= 70 && stats.buyRatio >= 0.6) {
+        return {
+          content: '你属于进攻型交易者，倾向于重仓参与市场，追求高收益。',
+          tag: '进攻型',
+          class: 'warning'
+        };
+      } else if (stats.avgPosition <= 40) {
+        return {
+          content: '你属于稳健型交易者，仓位控制较为保守，注重风险控制。',
+          tag: '稳健型',
+          class: 'positive'
+        };
+      } else {
+        return {
+          content: '你属于平衡型交易者，在风险和收益之间寻求平衡。',
+          tag: '平衡型',
+          class: ''
+        };
+      }
+    }
+
+    function getRiskAnalysis(analysis) {
+      const stats = analysis.stats;
+      if (stats.avgPosition >= 80 && stats.avgSinglePosition >= 40) {
+        return {
+          content: '你的仓位较为激进，单票持仓和总仓位都偏高，需要注意集中风险。',
+          tag: '高风险',
+          class: 'warning'
+        };
+      } else if (stats.avgPosition >= 50) {
+        return {
+          content: '你的仓位属于中等水平，风险可控但需关注市场波动。',
+          tag: '中等风险',
+          class: ''
+        };
+      } else {
+        return {
+          content: '你的仓位较为保守，风险控制意识较强。',
+          tag: '低风险',
+          class: 'positive'
+        };
+      }
+    }
+
+    function getBehaviorAnalysis(analysis) {
+      const stats = analysis.stats;
+      if (stats.dateRange <= 14 && stats.uniqueStocks >= 4) {
+        return {
+          content: '你交易频率较高，涉及股票较多，属于短线活跃型交易者。',
+          tag: '短线活跃'
+        };
+      } else if (stats.uniqueStocks <= 3) {
+        return {
+          content: '你交易的股票较为集中，属于专注型交易者。',
+          tag: '专注型'
+        };
+      } else {
+        return {
+          content: '你的交易节奏适中，属于均衡型交易者。',
+          tag: '均衡型'
+        };
+      }
+    }
+
+    function renderTradeBehaviorList(analysis) {
+      const behaviors = generateBehaviorInsights(analysis);
+      document.getElementById('tradeBehaviorList').innerHTML = behaviors.map(b => `
+        <div class="behavior-item">
+          <span class="behavior-icon">${b.icon}</span>
+          <div class="behavior-text">${b.text}</div>
+        </div>
+      `).join('');
+    }
+
+    function generateBehaviorInsights(analysis) {
+      const insights = [];
+      const stats = analysis.stats;
+
+      if (stats.avgPosition >= 70) {
+        insights.push({
+          icon: '📈',
+          text: '你的平均仓位较高，显示出较强的风险承受能力和进攻倾向。建议在市场波动较大时适当降低仓位以控制风险。'
+        });
+      } else if (stats.avgPosition <= 40) {
+        insights.push({
+          icon: '🛡️',
+          text: '你的平均仓位较为保守，风险控制意识较强。这是优点，但也可以考虑在确定性较高的机会中适度提升仓位。'
+        });
+      }
+
+      if (stats.uniqueStocks >= 5) {
+        insights.push({
+          icon: '🎯',
+          text: `你涉及了 ${stats.uniqueStocks} 只不同的股票，交易范围较广。建议适当聚焦，深入研究少数几只股票可能会带来更好的收益。`
+        });
+      } else if (stats.uniqueStocks <= 2) {
+        insights.push({
+          icon: '💡',
+          text: '你交易的股票非常集中，这体现了你的专注。但也要注意分散投资，避免单一标的带来的集中风险。'
+        });
+      }
+
+      if (stats.buys > stats.sells * 1.5) {
+        insights.push({
+          icon: '💰',
+          text: '你的买入操作明显多于卖出，显示出较强的多头倾向。建议建立明确的止损和止盈机制，确保盈利能够及时兑现。'
+        });
+      }
+
+      if (stats.dateRange <= 7) {
+        insights.push({
+          icon: '⚡',
+          text: '你的交易时间跨度较短，属于典型的短线交易风格。短线交易需要更强的纪律性，建议严格执行交易计划。'
+        });
+      } else if (stats.dateRange >= 30) {
+        insights.push({
+          icon: '🌱',
+          text: '你的交易时间跨度较长，更偏向中长线投资。这是一种成熟的投资方式，继续保持耐心和纪律性。'
+        });
+      }
+
+      if (insights.length === 0) {
+        insights.push({
+          icon: '📊',
+          text: '继续记录更多交易数据，系统将为你提供更精准的行为分析建议。'
+        });
+      }
+
+      return insights;
+    }
+
+    function renderTradeRiskAlerts(analysis) {
+      const alerts = generateRiskAlerts(analysis);
+      if (alerts.length === 0) {
+        document.getElementById('tradeRiskAlerts').innerHTML = `
+          <div class="risk-alert low">
+            <div class="risk-title">✅ 风险状态良好</div>
+            <div class="risk-content">根据你的交易记录分析，目前没有发现明显的风险隐患。继续保持良好的交易纪律！</div>
+          </div>
+        `;
+        return;
+      }
+
+      document.getElementById('tradeRiskAlerts').innerHTML = alerts.map(alert => `
+        <div class="risk-alert ${alert.level}">
+          <div class="risk-title">${alert.title}</div>
+          <div class="risk-content">${alert.content}</div>
+        </div>
+      `).join('');
+    }
+
+    function generateRiskAlerts(analysis) {
+      const alerts = [];
+      const stats = analysis.stats;
+
+      if (stats.avgPosition >= 80) {
+        alerts.push({
+          level: 'high',
+          title: '⚠️ 高仓位风险提示',
+          content: `你的平均仓位达到 ${stats.avgPosition.toFixed(0)}%，处于较高水平。高仓位在市场上涨时能带来更高收益，但在回调时也会放大损失。建议设置明确的止损线，并考虑在市场波动时适当降低仓位。`
+        });
+      }
+
+      if (stats.avgSinglePosition >= 50) {
+        alerts.push({
+          level: 'high',
+          title: '⚠️ 单票集中风险',
+          content: `你的单票平均持仓占比达到 ${stats.avgSinglePosition.toFixed(0)}%，存在较大的单一标的风险。建议分散投资，将单票仓位控制在 30% 以下，避免因个别股票的大幅波动影响整体账户。`
+        });
+      }
+
+      if (stats.highPositionCount === stats.total && stats.total >= 3) {
+        alerts.push({
+          level: 'medium',
+          title: '⚡ 仓位一致性过强',
+          content: '你所有交易都保持在高仓位水平，缺乏仓位管理的灵活性。建议根据市场环境调整仓位，在不确定性较高时降低仓位，在确定性较高时提升仓位。'
+        });
+      }
+
+      if (stats.sells === 0 && stats.total >= 5) {
+        alerts.push({
+          level: 'medium',
+          title: '💡 缺少卖出操作',
+          content: '你记录了多笔买入但没有卖出记录。建立明确的止盈止损策略非常重要，建议：1) 为每笔交易设定止损位；2) 设定盈利目标并在达到时部分或全部兑现；3) 定期复盘持仓并做出调整。'
+        });
+      }
+
+      if (stats.uniqueStocks >= 6 && stats.dateRange <= 14) {
+        alerts.push({
+          level: 'medium',
+          title: '🎭 交易过于分散',
+          content: `你在短时间内交易了 ${stats.uniqueStocks} 只不同的股票。频繁切换标的可能导致研究不深入，建议：1) 缩小关注范围；2) 对每只标的进行更深入的研究；3) 建立明确的选股标准。`
+        });
+      }
+
+      return alerts;
+    }
+
+    function initTradeScreen() {
+      initTradeForm();
+
+      document.getElementById('tradeAnalyzeBtn').addEventListener('click', showTradeScreen);
+      document.getElementById('tradeBackBtn').addEventListener('click', () => showScreen('intro'));
+      document.getElementById('clearTradesBtn').addEventListener('click', clearAllTradeRecords);
+      document.getElementById('analyzeTradesBtn').addEventListener('click', analyzeTradeRecords);
+      document.getElementById('tradeRecordBtn').addEventListener('click', showTradeScreen);
+      document.getElementById('tradeToTopBtn').addEventListener('click', () => showScreen('intro'));
+
+      const originalShowScreen = showScreen;
+      showScreen = function(name) {
+        if (name === 'trade') {
+          loadTradeRecords();
+          renderTradeList();
+          document.getElementById('tradeDate').valueAsDate = new Date();
+        }
+        originalShowScreen(name);
+      };
+    }
+
+    initTradeScreen();
   </script>
 </body>
 </html>
